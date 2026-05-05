@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+.venv/
+*.log
+
+# Django
+*.sqlite3
+/staticfiles
+/media
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
